@@ -1,3 +1,6 @@
+#deck:Causal Inference
+#separator:Comma
+
 Propensity score,\(\Pr[T|X]\)
 Transformed outcome,\(Y_i^{TO} = T_iY_i - (1-T_i)Y_i\) with \(\mathbb{E}[T_i^{TO}] = \tau_i\)
 Average Treatment Effect on Treated,\(\mathbb{E}[Y_1 - Y_0|T=1]\)

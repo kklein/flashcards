@@ -32,6 +32,6 @@ repos:
         language: system
         types: [text]
   - repo: https://github.com/kklein/anki-csv
-    rev: 0.0.5
+    rev: 0.1.0
     hooks:
       - id: anki-csv
