@@ -5,6 +5,7 @@ platforms = ["osx-arm64", "osx-64", "linux-64"]
 
 [dependencies]
 pre-commit = "*"
+conda = ">=26.11.0,<27"
 
 [tasks]
 pre-commit = "pre-commit run --all-files"
