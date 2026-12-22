@@ -151,7 +151,7 @@ RL: State-action value function,"\(Q^\pi(a, s) = \mathbb{E}_{\tau \sim p_\pi(\ta
 
 RL: Model-free,Not explicitly modeling the environment's transition probabilities \(T\).
 
-RL: Model-based,Expliclity modeling the environment's transition probabilities \(T\).
+RL: Model-based,Explicitly modeling the environment's transition probabilities \(T\).
 
 RL: Policy gradient,Explicitly modeling the policy \(\pi\) and update its parameters \(\theta\) based on the estimated gradient of the rewards.
 

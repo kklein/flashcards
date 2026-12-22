@@ -92,7 +92,7 @@ Approaches to deal with non-compliance,"1. Ignore receipt and focus on treatment
 4. 'As-treated', pretend people complied
 5. Drop non-complying observations"
 
-Honest tree,"Splits learned from one sample, CATEs in leafs trained on another sample. Avoids bias."
+Honest tree,"Splits learned from one sample, CATEs in leaves trained on another sample. Avoids bias."
 
 Prognostic effect,"\(\mathbb{E}[Y|X, T=0]\)"
 

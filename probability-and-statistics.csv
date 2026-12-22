@@ -113,7 +113,7 @@ Ways to do inference of posteriors,"1. Exact inference: Usually only possible if
 
 Major ways to do Variational Inferece,"1. Coordinate ascent with mean-field assumption
 2. Blackbox VI with score-gradient function
-3. Blackbox VI with reparametrization trick"
+3. Blackbox VI with reparameterization trick"
 
 Type I error,"False positive; Rejecting the null hypothesis even though it is true"
 Type II error,"False negative; Not rejecting the null hypothesis even though it is false"
