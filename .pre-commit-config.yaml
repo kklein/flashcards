@@ -1,13 +1,15 @@
 repos:
-  - repo: https://github.com/Quantco/pre-commit-mirrors-typos
-    rev: 1.13.20
+  - repo: local
     hooks:
-      - id: typos-conda
+      - id: typos
+        name: typos
+        entry: typos
+        language: system
         exclude: "french.csv"
-  - repo: https://github.com/codespell-project/codespell
-    rev: v2.2.4
-    hooks:
       - id: codespell
+        name: codespell
+        entry: codespell
+        language: system
         exclude: "french.csv"
   - repo: https://github.com/kklein/anki-csv
     rev: 0.0.5
